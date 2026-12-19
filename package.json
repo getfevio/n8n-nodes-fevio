@@ -1,0 +1,41 @@
+{
+  "name": "n8n-nodes-fevio",
+  "version": "0.1.0",
+  "description": "n8n community node for the Fevio company data API (UK, Romania, Europe)",
+  "license": "MIT",
+  "homepage": "https://docs.fevio.co.uk",
+  "keywords": [
+    "n8n-community-node-package",
+    "fevio",
+    "companies house",
+    "company data"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fevio/n8n-nodes-fevio.git"
+  },
+  "scripts": {
+    "build": "tsc && cp -R icons dist/",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/FevioApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Fevio/Fevio.node.js"
+    ]
+  },
+  "devDependencies": {
+    "n8n-workflow": "^3.6.2",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
