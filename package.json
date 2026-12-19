@@ -12,7 +12,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fevio/n8n-nodes-fevio.git"
+    "url": "git+https://github.com/getfevio/n8n-nodes-fevio.git"
   },
   "scripts": {
     "build": "tsc && cp -R icons dist/",
